@@ -3,6 +3,9 @@
   "version": "1.0.0",
   "description": "",
   "main": "server.js",
+  "engines": {
+    "node": "22.x"
+  },
   "scripts": {
     "test": "node tests/atsEngine.test.js && node tests/aiCopilot.test.js && node tests/share.test.js && node tests/authPasswordReset.test.js && node tests/transactionalEmails.test.js",
     "start": "node server.js",
