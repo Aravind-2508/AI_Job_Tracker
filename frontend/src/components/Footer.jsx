@@ -8,7 +8,7 @@ const Footer = ({ className = '' }) => {
                 <span>AI JobTracker &bull; Built with care</span>
             </div>
             <div className="text-muted/70">
-                Developed by <span className="font-medium text-text">B Revanth Kumar</span>
+                Developed by <span className="font-medium text-text">A Aravind</span>
             </div>
         </footer>
     );
